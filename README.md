@@ -1,54 +1,30 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="0xpranayy — engineer, building products at the edge of web3">
-</picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/last-train.png"><img src="assets/last-train.gif" width="100%" alt="A rooftop cat watches the last train cross the city."></picture>
 
-<br/><br/>
+## Hey, I’m Pranayy.
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg">
-  <img src="./assets/intro-light.svg" width="78%" alt="I care about products that feel inevitable — fast, quiet, and obvious in hindsight.">
-</picture>
-</p>
+I build iPhone and Apple Watch apps with SwiftUI. My projects range from prediction markets to daily routines and health tracking.
 
-<br/>
+[Website](https://0xpranayy.xyz) · [Writing](https://mirror.xyz/0xpranayy.eth) · [X](https://x.com/pronoy) · [Farcaster](https://farcaster.xyz/pranayagian)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/s-work-dark.svg">
-  <img src="./assets/s-work-light.svg" width="100%" alt="i. Selected work">
-</picture>
+### <img src="assets/folder.png" width="22" alt=""> &nbsp;Selected apps
 
-<a href="https://github.com/0xpranayyy/pulseswipe">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pulseswipe-dark.svg">
-  <img src="./assets/pulseswipe-light.svg" width="100%" alt="No. 01 — pulseswipe: swipe-first discovery for onchain markets">
-</picture>
-</a>
-<br/><br/>
+<table>
+<tr>
+<td width="48%"><a href="https://github.com/0xpranayyy/pulseapp"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/pulseapp.png"><img src="assets/pulseapp.gif" width="100%" alt="A live market chart on a phone"></picture></a></td>
+<td width="52%"><a href="https://github.com/0xpranayyy/pulseapp"><strong>Pulse ↗</strong></a><br>Follow Polymarket odds on iPhone and Apple Watch.</td>
+</tr>
+<tr>
+<td width="48%"><a href="https://github.com/0xpranayyy/sova"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sova.png"><img src="assets/sova.gif" width="100%" alt="An owl checks off a list"></picture></a></td>
+<td width="52%"><a href="https://github.com/0xpranayyy/sova"><strong>Sova ↗</strong></a><br>Plan your day, keep up with habits, and track goals.</td>
+</tr>
+<tr>
+<td width="48%"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/tayn.png"><img src="assets/tayn.gif" width="100%" alt="A pulsing heart on a watch"></picture></td>
+<td width="52%"><strong>TAYN</strong> · <sub>Private</sub><br>Review Apple Health data and keep a journal on iPhone.</td>
+</tr>
+</table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/s-tools-dark.svg">
-  <img src="./assets/s-tools-light.svg" width="100%" alt="ii. Materials">
-</picture>
+### <img src="assets/terminal.png" width="22" alt=""> &nbsp;Tools I use
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg">
-  <img src="./assets/tools-light.svg" width="100%" alt="TypeScript · React · Next.js · Node · Solidity · PostgreSQL">
-</picture>
+`Swift` `SwiftUI` `SwiftData` `HealthKit` `TypeScript` `Next.js` `Solidity`
 
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-  <img src="./assets/footer-light.svg" width="100%" alt="thank you for stopping by.">
-</picture>
-
-<p align="center">
-  <sub>
-    <a href="https://0xpranayy.xyz">website</a> &nbsp;·&nbsp;
-    <a href="https://mirror.xyz/0xpranayy.eth">writing</a> &nbsp;·&nbsp;
-    <a href="https://x.com/pronoy">x</a> &nbsp;·&nbsp;
-    <a href="http://farcaster.xyz/pranayagian">farcaster</a>
-  </sub>
-</p>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/river.png"><img src="assets/river.gif" width="100%" alt="A cat watches the lights on the river."></picture>
