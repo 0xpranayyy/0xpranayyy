@@ -2,7 +2,7 @@
 
 ## Hey, I’m Pranayy.
 
-I build iPhone and Apple Watch apps with SwiftUI. My projects range from prediction markets to daily routines and health tracking.
+I’m a full-stack developer with experience in blockchain, Web3, and crypto. I build web apps, backend services, and smart contracts, as well as native apps for iOS and watchOS.
 
 [Website](https://0xpranayy.xyz) · [Writing](https://mirror.xyz/0xpranayy.eth) · [X](https://x.com/pronoy) · [Farcaster](https://farcaster.xyz/pranayagian)
 
@@ -25,6 +25,6 @@ I build iPhone and Apple Watch apps with SwiftUI. My projects range from predict
 
 ### <img src="assets/terminal.png" width="22" alt=""> &nbsp;Tools I use
 
-`Swift` `SwiftUI` `SwiftData` `HealthKit` `TypeScript` `Next.js` `Solidity`
+`TypeScript` `React` `Next.js` `Node.js` `PostgreSQL` `Solidity` `Swift` `SwiftUI`
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/river.png"><img src="assets/river.gif" width="100%" alt="A cat watches the lights on the river."></picture>
